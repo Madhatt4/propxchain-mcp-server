@@ -2,6 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/@propxchain/mcp-server.svg)](https://www.npmjs.com/package/@propxchain/mcp-server)
 [![MCP](https://img.shields.io/badge/MCP-compatible-blue)](https://modelcontextprotocol.io)
+[![mcptry](https://mcptry.com/badge/io.github.Madhatt4/propxchain)](https://mcptry.com/servers/io.github.Madhatt4/propxchain)
 
 MCP server for [PropXchain](https://propxchain.com), the UK platform for selling or buying a home: one shared, live record of the transaction for seller, buyer, conveyancer and estate agent. (Not Propchain/PROPC, the unrelated crypto token.)
 
