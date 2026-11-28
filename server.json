@@ -4,11 +4,27 @@
   "title": "PropXchain",
   "description": "UK property transactions: status, checklists, documents, HM Land Registry intel.",
   "websiteUrl": "https://propxchain.com/agent",
+  "icons": [
+    {
+      "src": "https://propxchain.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://propxchain.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Madhatt4/propxchain-mcp-server",
     "source": "github"
   },
-  "version": "2.2.1",
+  "version": "2.2.2",
   "remotes": [
     {
       "type": "streamable-http",
